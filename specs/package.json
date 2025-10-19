@@ -1,0 +1,13 @@
+{
+  "name": "activitytracker-specs",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@typespec/compiler": "1.5.0",
+    "@typespec/http": "1.5.0",
+    "@typespec/openapi3": "1.5.0"
+  },
+  "scripts": {
+    "build": "tsp compile . --output-dir openapi"
+  }
+}
